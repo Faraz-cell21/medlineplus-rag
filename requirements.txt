@@ -1,0 +1,25 @@
+# Exact versions this project was built and tested with (Python 3.13).
+# Only packages our code imports directly are listed. pip installs their
+# dependencies (torch, transformers, ...) automatically.
+
+# API
+fastapi==0.165.0
+uvicorn[standard]==0.54.0
+pydantic==2.14.4
+pydantic-settings==2.16.3
+python-dotenv==1.2.4
+
+# Data download and parsing
+httpx==0.28.1
+lxml==6.1.3
+
+# Retrieval: embeddings, reranker, vector database
+sentence-transformers==6.3.0
+chromadb==1.5.9
+numpy==2.5.5
+
+# Generation
+groq==1.7.0
+
+# UI
+streamlit==1.67.0

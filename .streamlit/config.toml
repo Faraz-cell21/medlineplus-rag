@@ -1,0 +1,5 @@
+# Streamlit settings, read when you run `streamlit run ui/app.py` from the project root.
+
+[browser]
+# Don't send anonymous usage statistics to Streamlit.
+gatherUsageStats = false
